@@ -58,6 +58,8 @@ class PieChartPainter extends BaseChartPainter<PieChartData> {
     // Painted after the pie so the frame stays visible when a section
     // extends into the border area.
     drawBorder(canvasWrapper, holder);
+
+    disposeTemporaryTextPainters();
   }
 
   /// Rectangle the pie is laid out in.
