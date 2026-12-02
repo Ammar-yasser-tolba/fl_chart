@@ -823,6 +823,7 @@ class PieChartPainter extends BaseChartPainter<PieChartData> {
           textDirection: TextDirection.ltr,
           textScaler: holder.textScaler,
         )..layout();
+        trackTextPainter(tp);
 
         canvasWrapper.drawText(
           tp,
