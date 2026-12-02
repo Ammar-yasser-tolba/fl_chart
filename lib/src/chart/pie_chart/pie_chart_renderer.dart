@@ -195,4 +195,4 @@ class RenderPieChart extends RenderBaseChart<PieTouchResponse>
     painter.dispose();
     super.dispose();
   }
-        }
+}
