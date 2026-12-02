@@ -187,6 +187,4 @@ class RenderPieChart extends RenderBaseChart<PieTouchResponse>
     /// Below is the error message:
     /// Updated layout information required for RenderSemanticsAnnotations#f3b96 NEEDS-LAYOUT NEEDS-PAINT to calculate semantics.
     ///
-    /// I don't know how to solve this error. That's why we disabled semantics for now.
-  }
-        }
+    /// I don't know how to solve this error. That's why we disabled semantics for now.}
